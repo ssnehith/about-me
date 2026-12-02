@@ -1,0 +1,94 @@
+
+
+ /* .nav ul{
+    display: flex;
+ }
+
+
+.Container {
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+    background-color: aqua;
+}
+
+.Card {
+    width: 80%;
+    background-color: white;
+    border: 1px solid #bfbfbf;
+    border-radius: 15px;
+    padding: 30px 40px;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+} */
+
+body{
+    background-color: bisque;
+    padding: 20px;
+}
+
+
+.card{
+    /* display: flex; */
+    background-color: aqua;
+    width: 75%;
+    padding: 20px;
+    margin: auto;
+    border-radius: 20px;
+    
+
+}
+
+.card img{
+    width: 100%;
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;    
+}
+
+.nav ul li a{
+    color: darkslategrey;
+    font-size: 25px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.im_responsible{
+    width: 35%;
+    background-color: aliceblue;
+    padding: 5px;
+    border-right: 10px;
+    border-right-color: green;
+    border-right-style: solid;
+
+}
+
+.im_responsible h2{
+    font-size: 40px;
+}
+
+.im_responsible p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.text h2{
+    font-size: 30px;
+    width: 75%;
+    color: slategray;
+}
+
+.text p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
