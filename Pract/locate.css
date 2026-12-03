@@ -1,0 +1,19 @@
+.section{
+    width: 75%;
+    display: block;
+}
+
+.section table,th,td{
+    border: 1px solid black;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+td,th{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;    
+    padding: 5px;
+}
