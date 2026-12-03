@@ -1,0 +1,17 @@
+.section{
+    width: 75%;
+    display: block;
+    padding-left: 20px;
+}
+
+
+
+.section p,li{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.section h2{
+    font-size: 30px;
+    color: slategray;
+}

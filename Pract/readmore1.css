@@ -1,0 +1,29 @@
+.section{
+    width: 35%;
+    display: block;
+    padding: 20px;
+}
+
+.section b{
+    font-size: 25px;
+}
+
+.section p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.section ul li a{
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: #305980;
+    color: white;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    text-align: center;
+    border-top: white solid 15px;
+}

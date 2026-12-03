@@ -1,0 +1,37 @@
+.section{
+    width: 75%;
+    display: block;
+}
+
+.section h2{
+    color: slategrey;
+    font-size: 25px;
+}
+
+.section p{
+    font-size: 20px;
+}
+
+.flex{
+    display: flex;
+}
+
+.paragraphs{
+    display: block;
+}
+
+.flex img {
+    width: 30%;
+    height: auto;
+}
+
+
+footer {
+    background-color: #305980;
+    color: white;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    text-align: center;
+    border-top: white solid 15px;
+}

@@ -1,0 +1,30 @@
+.section{
+    display: block;
+    width: 75%;
+}
+
+.section h2{
+    font-size: 30px;
+    color: slategray;
+}
+
+.section h3{
+    font-size: 25px;
+    color: slategray;
+}
+
+
+
+.section img{
+    width: 50%;
+    /* height: auto; */
+}
+
+.section p,i{
+        font-size: 20px;
+}
+
+.section b{
+    font-size: 25px;
+    color: slategray;
+}

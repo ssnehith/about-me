@@ -28,14 +28,14 @@
 } */
 
 body{
-    background-color: bisque;
+    background-color: #167D8D;
     padding: 20px;
 }
 
 
 .card{
     /* display: flex; */
-    background-color: aqua;
+    background-color: #B9E4E8;
     width: 75%;
     padding: 20px;
     margin: auto;
@@ -66,7 +66,7 @@ a{
 .im_responsible{
     width: 35%;
     background-color: aliceblue;
-    padding: 5px;
+    padding-left: 15px;
     border-right: 10px;
     border-right-color: green;
     border-right-style: solid;
@@ -91,4 +91,32 @@ a{
 .text p{
     font-family: 'Times New Roman', Times, serif;
     font-size: 20px;
+}
+
+.section{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+.section div{
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.section div h2{
+    color: slategray;
+}
+
+footer {
+    background-color: #305980;
+    color: white;
+    padding: 15px;
+    font-family: Arial, sans-serif;
+    border-radius: 5px;
+    text-align: center;
+    border-top: white solid 15px;
 }
