@@ -1,0 +1,146 @@
+.header{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5px;
+    align-items: center;
+
+}
+
+.header img{
+    width: 150px;
+}
+
+.header img:hover{
+    width: 160px;
+}
+
+.header nav ul{
+    display:flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 20px;
+    align-items: center;
+}
+
+.header nav ul li button{
+    background-color: yellow;
+    width: auto;
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 5px;
+}
+
+.contact{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aquamarine;
+    font-size: 15px;
+    padding: 5px;
+}
+
+.contact p{
+    animation: move 10s linear infinite;
+    font-size: 18px;
+
+}
+
+@keyframes move{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(100px);}
+}
+
+.section img{
+    width: 100%;
+    height: 500px;
+    position: relative;
+}
+
+.section h1{
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    text-align: center;
+    font-size: 50px;
+}
+
+.section h4{
+    position: absolute;
+    top: 70%;
+    left: 20%;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+.who_are_we{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    padding: 100px;
+    padding-bottom: 25px;
+
+}
+
+.who_are_we img{
+    width: 450px;
+}
+
+.who_are_we div button{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: 1000;
+    border: 1px solid grey;
+    border-radius: 20px;
+    padding: 8px;
+}
+
+.who_are_we div{
+    margin: 25px;
+    line-height: 1.5;
+}
+
+.who_are_we div p{
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+.who_are_we div i{
+    font-size:30px ;
+}
+
+
+.title{
+    text-align: center;
+    font-size: 40px;
+}
+ 
+
+
+.blinds{
+    padding: 100px;
+}
+
+.blinds img{
+    width: 400px;
+    height: 350px;
+}
+
+.card{
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    padding-left: 0;
+    line-height: 1.5;
+}
+
+.card p{
+    font-family: sans-serif;
+    font-size: 20px;
+}
+
+.blinds div div{
+        display: block;
+}
+
+

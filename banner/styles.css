@@ -1,0 +1,58 @@
+/* .banner{
+position: relative;
+
+}
+
+.banner h2{
+    position: absolute;
+    background-color: transparent;
+    top: 10%;
+} */
+
+.container{
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+
+}
+
+
+.card{
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 20px;
+    flex: 1;
+}
+
+.card:hover{
+    background-color: aquamarine;
+    transform: scale(1.1);
+
+}
+
+/*small screens*/
+@media(max-width:480px) {
+    .container{
+        flex-direction: column;
+    }    
+}
+
+
+/*Large screens*/
+@media(min-width:481px) and (max-width:767px) {
+    .container{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }    
+
+    .card{
+        flex: auto;
+        width: 38%;
+        background-color: bisque;
+    }
+
+}
+
+
+

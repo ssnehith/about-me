@@ -40,9 +40,8 @@ body{
     padding: 20px;
     margin: auto;
     border-radius: 20px;
-    
-
 }
+
 
 .card img{
     width: 100%;
@@ -119,4 +118,15 @@ footer {
     border-radius: 5px;
     text-align: center;
     border-top: white solid 15px;
+}
+
+@media (min-width:481px) and (max-width:768px){
+.card{
+    width: 95%;
+}
+
+.section {
+        flex-wrap: wrap;
+    }
+
 }

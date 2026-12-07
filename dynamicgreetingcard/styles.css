@@ -1,0 +1,15 @@
+.welcome{
+    text-align: center;
+}
+
+#btn{
+    border-radius: 20px;
+    padding: 5px;
+    font-size: 20px;
+    background-color: pink;
+}
+
+#btn:hover{
+
+transform: scale(1.05);
+}
