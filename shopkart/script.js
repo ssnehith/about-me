@@ -26,3 +26,28 @@ setInterval(function () {
     banner.appendChild(banner.firstElementChild);
 }, 2000);
 
+
+let account = document.querySelector("#login");
+let logout_btn = document.querySelector("#logout-btn");
+
+let currentUser = JSON.parse(
+    sessionStorage.getItem("loggedInUser")
+);
+
+if (currentUser) {
+
+    account.textContent = "👤 " + currentUser.fullName;
+
+    logout_btn.hidden = false;
+
+    account.removeAttribute("href");
+}
+
+logout_btn.addEventListener("click", () => {
+
+    sessionStorage.removeItem("loggedInUser");
+
+    alert("Logged out successfully!");
+
+    window.location.href = "./login.html";
+});
