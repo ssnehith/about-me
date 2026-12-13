@@ -1,0 +1,70 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+#kart-logo{
+    color: purple;
+}
+
+.shopkart-header{
+    display: flex;
+    gap: 20px;    
+}
+
+.shopkart-header a{
+        text-decoration: none;
+}
+
+.search{
+    display: flex;
+}
+
+#search-input{
+    width: 400px;
+    color: purple;
+}
+
+#search-btn{
+    background-color: purple;
+    border: 0;
+}
+
+#nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+#nav{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 50px;
+}
+
+#nav a{
+    text-decoration: none;
+}
+
+#nav a:hover{
+    color: purple;
+    font-size: large;
+}
+
+#categories-dropdown-select{
+    padding: 5px;
+}
+
+.banner {
+    display: flex;
+    overflow: hidden;
+    padding: 20PX 0;
+}
+
+.banner img {
+    width: 100%;
+    /* flex-shrink: 0; */
+}

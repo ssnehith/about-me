@@ -1,0 +1,97 @@
+body{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #D552A3;
+}
+
+#master-div{
+    display: flex;
+    gap: 30px;
+    background-color: #98E8DE;
+    width: 75%;
+    border-radius: 10px;
+}
+
+#master-div img{
+    height: 600px;
+    border-bottom-left-radius:10px ;
+    border-top-left-radius: 10px;
+}
+
+#shopkart-header {
+    flex: 1;
+    text-align: center;
+}
+
+/* #shopkart-header p{
+    padding: 0;
+} */
+
+#heading-kart{
+    color: purple;
+}
+
+
+#login-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    width: 80%;
+    margin: auto;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#login-btn {
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%;
+    margin: auto;
+}
+
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 80%;
+    margin: auto;
+}
+
+.divider hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid lightgray;
+}
+
+
+#other-logins{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#other-logins button{
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 30%;
+}
+
+a{
+    text-decoration: none;
+}
+

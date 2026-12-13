@@ -1,0 +1,68 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #D552A3;
+    
+}
+
+body img{
+    height: 600px;
+    display: block;
+}
+
+#resgister{
+    display: flex;
+    width: 75%;
+}
+
+#resgister-section{
+    background-color: #98E8DE;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    flex: 1;
+    
+}
+
+#headings{
+    text-align: center;
+}
+
+#resgister-form{
+    display: flex;
+    flex-direction: column;
+}
+
+
+#resgister-form{
+    width: 80%;
+    gap: 5px;
+}
+
+#reister-terms{
+    display: flex;
+    gap: 20px;
+}
+
+#register-btn{
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 50%;
+    margin: auto;
+}
+
+a{
+    text-decoration: none;
+    color: purple;
+}
+
+#span-kart{
+    color: purple;
+}
