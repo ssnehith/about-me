@@ -1,0 +1,75 @@
+body{
+    background-image: url("./17973903.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#login{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+background-color: aliceblue;
+padding: 20px;
+gap: 10px;
+border-radius: 10px;
+background-color: rgba(255, 255, 255,0.3);
+}
+
+#login-areas{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+input[type="email"],
+input[type="password"]{
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    /* font-size: 15px; */
+    padding: 5px;
+}
+
+#checkbox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#down-section{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+
+}
+
+#button{
+    width: 75%;
+    padding: 7px;
+    border:none;
+    border-radius: 20px;
+    background-color: bisque;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#button:hover {
+    background-color: orange;
+}
+
+#button:active {
+    transform: scale(0.95);
+}
+
+p{
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
