@@ -29,7 +29,7 @@ button.addEventListener("click", () => {
     else {
         let user = users.find(user => user.email === em);
         console.log(user);
-        if(user==="undefined"){
+        if(user===undefined){
             alert("User account must exist")
         }
         else if(user.status!=="Active"){
@@ -39,6 +39,7 @@ button.addEventListener("click", () => {
             window.location.href="./admin.html"
         }
         else if(user.role==="Customer"){
+            sessionStorage.setItem("loggedInUser",JSON.stringify(user))
             window.location.href="./customer.html"
         }
         else {

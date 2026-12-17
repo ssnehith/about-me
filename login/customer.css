@@ -1,0 +1,130 @@
+#main-section{
+    background-color: whitesmoke ;
+}
+
+#header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0 10px ;
+}
+
+#header h1{
+    color: purple;
+}
+
+#search{
+    width: 50%;
+}
+
+#account-area{
+    display: flex;
+    gap: 10px;
+}
+
+#nav{
+    background-color: purple;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#nav a{
+    text-decoration: none;
+    color: white;
+}
+
+#advertisement{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: rgb(225, 189, 225);
+}
+
+#advertisement img{
+    height: 200px;
+    width: 300px;
+    border-radius: 20px;
+}
+
+#adv-text-sec p{
+    color: purple;
+}
+
+#adv-text-sec h2{
+    color: rgb(37, 1, 95);
+}
+
+#adv-text-sec button{
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: purple;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#adv-text-sec button:hover{
+    transform: scale(0.9);
+}
+
+#cart {
+    cursor: pointer;
+}
+
+#cart:hover {
+    color: purple;
+}
+
+#products{
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+
+}
+
+#products img{
+    width: 300px;
+    border-radius: 20px;
+    border: 1px solid  black;
+}
+
+#products div{
+    padding: 20px;
+    background-color: white;
+}
+
+#products div button{
+    width: 100%;
+    padding:10px 0;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    background-color: purple;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+#products div button:hover{
+    transform: scale(0.9);
+
+}
+
+#footer{
+    background-color: rgb(55, 53, 53);
+    color: white;
+    text-align: center;
+    margin: 20px 0 0;
+    padding: 5px;
+}
+
+
+
+
